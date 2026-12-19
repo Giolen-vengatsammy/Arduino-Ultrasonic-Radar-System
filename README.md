@@ -10,7 +10,7 @@ This project was completed as part of my personal robotics and embedded systems 
 
 ## Project Demonstration
 
-[Watch the project demonstration video](Videos/Project_Demonstration.mp4)
+[Watch the project demonstration video](https://youtu.be/zfPL2jAWyuk)
 
 ## Project Objectives
 
