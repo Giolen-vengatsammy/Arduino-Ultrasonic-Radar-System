@@ -12,6 +12,13 @@ This project was completed as part of my personal robotics and embedded systems 
 
 [Watch the project demonstration video](https://youtu.be/FNGDezR724k) 
 
+## Project Image
+
+### Hardware Setup
+
+![Hardware Setup](IMG_5195.JPG)
+
+
 ## Project Objectives
 
 - Implement a functional ultrasonic object detection system.
