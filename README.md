@@ -20,7 +20,7 @@ This project was completed as part of my personal robotics and embedded systems 
 ![Hardware Setup](IMG_5187.JPG)
 
 ### Connections 
-![Connections Setup](IMG_5487.JPG)
+![Hardware Setup](IMG_5487.JPG)
 
 
 ## Project Objectives
